@@ -1,0 +1,10 @@
+FORMAL_ONE_SHOT fdca0533c8d37bc3f15c40fd06f6c13f2480db3671c2aebe48aa9801ccea1ae8
+Three input hashes matched before parsing
+[INPUT] Primary=284, Bio=284, MPA=(871, 345), header='#mpa_v30_CHOCOPhlAn_201901'
+[QC] Exact Primary_data.csv field: Use of any lipid-lowering medication (Yes=1,No=0)
+[QC] Prespecified clinical counts verified [284, 241, 283, 240, 283, 260, 257]
+[QC_INFO] No UNKNOWN row present; using denom=100.0.
+[QC_INFO] GMWI2 exact full-taxonomy match: 869/3200 total features.
+[QC] Verified exact identities of 91/95 nonzero-weight features.
+[QC_VERIFY] Official decision_function vs manual (intercept + S_pos - S_neg) max_abs_diff = 1.332e-15
+[QC] Shannon available 284/284
