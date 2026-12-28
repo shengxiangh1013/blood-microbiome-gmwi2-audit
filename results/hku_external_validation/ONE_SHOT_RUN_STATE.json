@@ -1,0 +1,49 @@
+{
+  "status": "COMPLETE",
+  "mode": "FORMAL_ONE_SHOT fdca0533c8d37bc3f15c40fd06f6c13f2480db3671c2aebe48aa9801ccea1ae8",
+  "start_utc": "2026-12-28T08:07:38.188627+00:00",
+  "python": "3.11.9",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "pandas": "3.0.6",
+    "sklearn": "1.2.2",
+    "joblib": "1.6.0"
+  },
+  "runner_sha256": "69267806942d5fdcc2e0fc688a8b21371df26ad41dd04599a59d064011471c24",
+  "pinned": {
+    "02_complete_frozen_model_manifest.json": "11de2ece92ed3d1ee4299a07785c2c5a13033f6776112f85955e4452680aceb1",
+    "02_HKU_frozen_input_manifest.json": "d85ff145f564f3d2eaf3d2e69d4fea7c4518927b6d7dbcdad0f50b0a1b2a0ec4",
+    "GMWI2_model.joblib": "5db7e708f984f4d167e90a52bd83e9f09df302745bea527348f43791214646a3",
+    "feature_map.csv": "e73c22787f109516e20a6edf41ee2e4f2f8a9bf67a56814c116b13e698d375f8",
+    "hku_core.py": "db9fe2ea6efa4701ae420d71336bee205e46b80f6aa9e17e777d82468bd4c4e9"
+  },
+  "input_sha256": {
+    "Primary_data.csv": "79ad2ede7f89e1fb857a96f2eccba198ce700c44ae56fc910bb68778c0183c48",
+    "Blood_stool_biomarkers.csv": "d347a63bc0328e824b06a5876b6ac711b57ce6579f003295bfb802ae0a2ef842",
+    "metaphlan3_res.tsv": "115f2b977bc1f8122af53b0664fa05c4321bea716d7d27a0f4fc02e318814eb6"
+  },
+  "n_matched": 284,
+  "subset_counts": {
+    "Primary_All_284": 284,
+    "Sens1_NoAntihypertensive_241": 241,
+    "Sens2_Age40to65_283": 283,
+    "Sens3_Age40to65_NoAHT_240": 240,
+    "Sens4_StrictHyphenID_283": 283,
+    "Sens5_NoStatins_260": 260,
+    "Sens6_NoLipidLowering_257": 257
+  },
+  "gmwi2_official_max_abs_diff": 1.3322676295501878e-15,
+  "rows": [
+    8,
+    100,
+    8
+  ],
+  "result_hashes": {
+    "frozen_model_sha256_verification.csv": "d1d76d202e4328591b89be7b48766d3028dbf3e57f0b94b28cef6d9aa9ab0390",
+    "hku_exploratory_endpoints_results.csv": "de1b4b9fc37fe5026dbaabddf36f836e694c99d0391d8d53f58ee9ba01861075",
+    "hku_fewshot_calibration_results.csv": "8dd40a453a3c836f40b91e2804fbcf556cbc214a446519436086fa56732d0f61",
+    "hku_zeroshot_results.csv": "f466d7ae64ae59a99042ffe2108bdabc8386f600ea4f1698e68994811a221ba5"
+  },
+  "end_utc": "2026-12-28T08:07:53.282848+00:00"
+}
