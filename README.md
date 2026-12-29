@@ -20,6 +20,11 @@ This repository provides the core analysis scripts, frozen model manifests, cryp
 3. **One-Shot Independent External Validation (`code/03_hku_external_validation_v1_2_2d/`)**
    - Guarded, hash-verified one-shot validation runner (`hku_check.py` / `hku_core.py`) applied to the independent Hong Kong University (HKU) cohort (`N = 284`, Virwani et al., *Hypertension* 2023, PMID `37073724`).
    - All 8 frozen development model bundles verified via SHA-256 (`manifests/frozen_model_sha256_verification.csv`) without retraining or post-hoc tuning.
+4. **Calibration Gain Decomposition, Post Hoc Simulation & Open-Cohort Screening Scripts (`code/04_calibration_decomposition_and_simulation/`)**
+   - Comparable six-cohort zero-shot & `k = 20` calibration gain decomposition ($G_0, G_1, G_2$) plus the 1,080-scenario × 1,000-replicate post hoc Monte Carlo simulation (`paper1_calibration_audit_cpu.py`, seed `20261229`).
+   - Strict whitelist-only aggregate verification script for public candidate cohort screening (`rebuild_sun_whitelist_audit.py`) and targeted public API literature/repository verification (`step3_targeted_open_verification.py`). Scripts only; no individual-level data redistributed.
+5. **Publication Figures & Tables Generation Scripts (`code/05_figures_and_tables/`)**
+   - Reproducible local Python scripts for generating Figures 1–4 (`plot_chinese_main_figures.py`), Supplementary Figures S1–S3, and formatted academic tables (`generate_chinese_tables_and_supp_figs.py`). Scripts only.
 
 ---
 
@@ -52,9 +57,11 @@ All values below are taken directly from `results/hku_external_validation/`:
 │   ├── DATA_SOURCES.md                        # Direct public data links, PMIDs, DOIs, pinned commits & SHA-256s
 │   └── 01_verified_cohort_provenance.csv      # Verified provenance table for all cohorts
 ├── code/
-│   ├── 01_upstream_audit_and_fix/             # Upstream GMWI2/Shannon normalization, clinical units & overlap audits
-│   ├── 02_dev_modeling_and_calibration/       # Nested LOSO CV, within-study centering, calibration, freezing & P2 nulls
-│   └── 03_hku_external_validation_v1_2_2d/    # Official guarded one-shot HKU external validation CLI & test suite
+│   ├── 01_upstream_audit_and_fix/                   # Upstream GMWI2/Shannon normalization, clinical units & overlap audits
+│   ├── 02_dev_modeling_and_calibration/             # Nested LOSO CV, within-study centering, calibration, freezing & P2 nulls
+│   ├── 03_hku_external_validation_v1_2_2d/          # Official guarded one-shot HKU external validation CLI & test suite
+│   ├── 04_calibration_decomposition_and_simulation/ # Calibration gain decomposition, 1,080-scenario simulation & open-cohort scripts
+│   └── 05_figures_and_tables/                       # Reproducible local Python scripts for manuscript figures and tables
 ├── manifests/
 │   ├── 02_complete_frozen_model_manifest.json # Frozen model coefficients, preprocessing parameters & SHA-256s
 │   ├── 02_HKU_frozen_input_manifest.json      # Pinned HKU raw input SHA-256 digests
